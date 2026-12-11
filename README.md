@@ -1,4 +1,4 @@
-<img width="617" height="343" alt="image" src="https://github.com/user-attachments/assets/560a9fa1-449b-4fc3-a80b-3b73a5e6bb22" /># Рожков Савелий ЛА-3 Лабораторная №3
+# Рожков Савелий ЛА-3 Лабораторная №3
 
 # Задание 1
 
